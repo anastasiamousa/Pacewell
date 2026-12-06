@@ -24,6 +24,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		EC66565A30C5B57800FE54C6 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		ECF465D230C1DFA300B5F2C4 /* Pacewell.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pacewell.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ECF465DF30C1DFA600B5F2C4 /* PacewellTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PacewellTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		ECF465E930C1DFA600B5F2C4 /* PacewellUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PacewellUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +76,7 @@
 		ECF465C930C1DFA300B5F2C4 = {
 			isa = PBXGroup;
 			children = (
+				EC66565A30C5B57800FE54C6 /* README.md */,
 				ECF465D430C1DFA300B5F2C4 /* Pacewell */,
 				ECF465E230C1DFA600B5F2C4 /* PacewellTests */,
 				ECF465EC30C1DFA600B5F2C4 /* PacewellUITests */,
