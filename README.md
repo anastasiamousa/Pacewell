@@ -35,6 +35,27 @@ The initial SwiftUI app has been created and successfully launched in the iOS Si
 | OpenAI API | Planned AI feedback integration |
 | Swift Testing | Automated testing |
 
+## Design System
+
+Pacewell uses a lightweight, token-based design system
+inspired by a calm, minimal running aesthetic.
+
+The visual identity combines forest green, warm ivory,
+off-white surfaces, and accessible typography.
+
+### Design Tokens
+
+- **Colors:** Semantic colors defined in the Asset Catalog.
+- **Spacing:** Centralized spacing values through `PacewellSpacing`.
+- **Corner Radii:** Reusable corner radius values through `PacewellRadius`.
+- **Typography:** Dynamic Type-compatible system font styles through `PacewellTypography`.
+
+A dedicated SwiftUI preview provides a visual reference
+for the initial color palette.
+
+The design system will evolve incrementally as new
+screens and reusable components are introduced.
+
 ## Getting Started
 
 1. Clone the repository.
@@ -48,7 +69,7 @@ No external API credentials are required for the initial version.
 
 - [x] Initialize SwiftUI project
 - [x] Create GitHub repository
-- [ ] Implement design system
+- [x] Implement design system foundation
 - [ ] Build Today screen
 - [ ] Integrate HealthKit
 - [ ] Implement training recommendation engine
