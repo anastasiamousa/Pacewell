@@ -3,9 +3,9 @@
 
 **One step at a time.**
 
-Pacewell is a personal iOS running companion designed to help beginner runners build endurance through activity tracking, recovery awareness, and personalized workout recommendations.
+Pacewell is a personal iOS running companion designed to help beginner runners build endurance through activity tracking, recovery awareness and personalized workout recommendations.
 
-Built with SwiftUI, Pacewell explores modern iOS architecture, Apple frameworks, and AI-powered coaching.
+Built with SwiftUI, Pacewell explores modern iOS architecture, Apple frameworks and AI-powered coaching.
 
 ## Project Status
 
@@ -41,7 +41,7 @@ Pacewell uses a lightweight, token-based design system
 inspired by a calm, minimal running aesthetic.
 
 The visual identity combines forest green, warm ivory,
-off-white surfaces, and accessible typography.
+off-white surfaces and accessible typography.
 
 ### Design Tokens
 
@@ -81,8 +81,8 @@ No external API credentials are required for the initial version.
 
 Development begins with mock data.
 
-Personal workout data, health information, access tokens, and API secrets must never be committed to this repository.
+Personal workout data, health information, access tokens and API secrets must never be committed to this repository.
 
 ## Development Approach
 
-Pacewell is built incrementally, focusing on clean architecture, testability, maintainability, and clear documentation.
+Pacewell is built incrementally, focusing on clean architecture, testability, maintainability and clear documentation.
