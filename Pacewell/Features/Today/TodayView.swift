@@ -15,11 +15,14 @@ struct TodayView: View {
                 header
                 workoutCard
                 coachNote
+               
+                NavigationLink {
+                    WorkoutDetailsView()
+                } label: {
+                    Text("View Today's Workout")
+                }
+                .buttonStyle(PacewellPrimaryButtonStyle())
 
-                PacewellPrimaryButton(
-                    title: "View Today's Workout",
-                    action: {}
-                )
             }
             .padding(PacewellSpacing.lg)
         }
